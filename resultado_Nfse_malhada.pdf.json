@@ -1,0 +1,10 @@
+{
+    "arquivo": "Nfse_malhada.pdf",
+    "valor_total": 1000.0,
+    "emitente": {
+        "razao_social": "Nome / Razao Social E-mail",
+        "nome_fantasia": "Não encontrado",
+        "cnpj_cpf": "14.105.217/0001-70"
+    },
+    "status": "Sucesso"
+}
